@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8f9fa;
+  width: 300px;
+  min-height: 200px;
+}
+
+.container {
+  padding: 16px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.header-text h1 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #868e96;
+  margin-top: 1px;
+}
+
+.usage-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.usage-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e9ecef;
+}
+
+.site-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #343a40;
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-duration {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4c6ef5;
+  background: #edf2ff;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.rank {
+  font-size: 11px;
+  color: #adb5bd;
+  font-weight: 600;
+  min-width: 18px;
+  margin-right: 6px;
+}
+
+.site-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.loading,
+.empty {
+  text-align: center;
+  font-size: 13px;
+  color: #adb5bd;
+  padding: 24px 0;
+}
+
+footer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e9ecef;
+  text-align: center;
+}
+
+.dashboard-link {
+  font-size: 12px;
+  color: #4c6ef5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.dashboard-link:hover {
+  text-decoration: underline;
+}
